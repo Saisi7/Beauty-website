@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Saisi Glamour | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">SG</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <button id="themeToggle">🌙</button>
+        <div class="cart">🛒 <span id="cartCount">0</span></div>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <h1 id="greeting"></h1>
+        <p id="date"></p>
+        <h2>Welcome to Saisi Glamour</h2>
+        <p>Your one-stop beauty shop for hair & nails 💅</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Saisi Glamour. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Saisi Glamour | Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">SG</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <div class="cart">🛒 <span id="cartCount">0</span></div>
+    </nav>
+</header>
+
+<main>
+<section class="products">
+    <h2>Our Products & Services</h2>
+
+    <div class="product-grid">
+        <div class="product">
+            <h3>Locs</h3>
+            <p>Ksh 5000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Braiding</h3>
+            <p>Ksh 1500 - 2500</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Weaving</h3>
+            <p>Ksh 2000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Manicure</h3>
+            <p>Ksh 1000 - 2500</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Pedicure</h3>
+            <p>Ksh 1000 - 2000</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Hair Foods</h3>
+            <p>Ksh 750</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Hair Fertilizer</h3>
+            <p>Ksh 950</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product">
+            <h3>Braiding Gel</h3>
+            <p>Ksh 700</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Saisi Glamour</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | Saisi Glamour</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">SG</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+<section class="about">
+    <h2>About Saisi Glamour</h2>
+    <p>
+        Saisi Glamour is a beauty website that is accessible for booking, enquiries
+        and viewing the products available in our shop. We provide great customer service.
+    </p>
+
+    <p>
+        On weekdays we operate from <strong>6:00am – 8:00pm</strong> and on weekends
+        from <strong>5:00am – 10:00pm</strong>.
+    </p>
+
+    <p>
+        We ensure maximum security within and around our premises for your comfort.
+    </p>
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Saisi Glamour</p>
+</footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Saisi Glamour</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">SG</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+<section class="contact">
+    <h2>Contact Us</h2>
+
+    <form onsubmit="return validateForm()">
+        <label>Name</label>
+        <input type="text" id="name" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Message</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Saisi Glamour</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
